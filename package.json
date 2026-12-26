@@ -1,0 +1,20 @@
+{
+  "name": "scrapbot-arena",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^8.4.5"
+  },
+  "dependencies": {
+    "@fontsource/chakra-petch": "^6.0.0",
+    "@fontsource/jetbrains-mono": "^6.0.0",
+    "@fontsource/noto-sans-devanagari": "^6.0.0",
+    "@fontsource/plus-jakarta-sans": "^6.0.0"
+  }
+}

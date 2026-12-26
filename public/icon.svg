@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <rect width="128" height="128" rx="28" fill="#181A1F"/>
+  <rect x="8" y="8" width="112" height="112" rx="22" stroke="#F59E0B" stroke-width="3" stroke-opacity="0.45"/>
+  <!-- Bot wedge chassis -->
+  <path d="M24 76L44 46H88L98 76H24Z" fill="#E86A17" stroke="#FDE68A" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="48" y="54" width="26" height="12" rx="3" fill="#181A1F"/>
+  <rect x="52" y="57" width="8" height="6" rx="2" fill="#38BDF8"/>
+  <rect x="62" y="57" width="8" height="6" rx="2" fill="#38BDF8"/>
+  <!-- Saw blade -->
+  <circle cx="100" cy="68" r="14" fill="#CBD5E1" stroke="#334155" stroke-width="3"/>
+  <circle cx="100" cy="68" r="5" fill="#181A1F"/>
+  <!-- Wheels -->
+  <circle cx="42" cy="84" r="16" fill="#2A2E35" stroke="#94A3B8" stroke-width="4"/>
+  <circle cx="42" cy="84" r="6" fill="#F59E0B"/>
+  <circle cx="80" cy="84" r="14" fill="#2A2E35" stroke="#94A3B8" stroke-width="4"/>
+  <circle cx="80" cy="84" r="5" fill="#F59E0B"/>
+  <!-- Sparks -->
+  <path d="M108 42L116 34M112 50H120M96 36L94 28" stroke="#FDE047" stroke-width="3" stroke-linecap="round"/>
+</svg>

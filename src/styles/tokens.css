@@ -1,0 +1,50 @@
+:root {
+  /* Industrial steel & charcoal surfaces */
+  --bg-canvas: #121418;
+  --bg-surface: #1A1D23;
+  --bg-elevated: #22262E;
+  --bg-input: #15181D;
+  --bg-hover: #2A2F3A;
+
+  /* Crisp steel hairlines */
+  --line-subtle: rgba(255, 255, 255, 0.08);
+  --line-strong: rgba(255, 255, 255, 0.16);
+
+  /* Text hierarchy */
+  --text-primary: #F1F5F9;
+  --text-secondary: #A6B0BF;
+  --text-muted: #707B8E;
+
+  /* Curated industrial accents */
+  --accent: #E86A17;
+  --accent-bright: #F59E0B;
+  --accent-ink: #111317;
+  --accent-soft: rgba(245, 158, 11, 0.13);
+
+  --mint: #22C55E;
+  --mint-soft: rgba(34, 197, 94, 0.14);
+  --danger: #DC4C3E;
+  --danger-soft: rgba(220, 76, 62, 0.14);
+  --cyan: #38BDF8;
+  --cyan-soft: rgba(56, 189, 248, 0.14);
+  --gold: #F59E0B;
+  --rose: #FB7185;
+
+  /* Typography */
+  --font-display: 'Chakra Petch', 'Noto Sans Devanagari', sans-serif;
+  --font-body: 'Plus Jakarta Sans', 'Noto Sans Devanagari', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* Radii & elevation */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.28);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.42);
+  --shadow-lg: 0 18px 48px rgba(0, 0, 0, 0.6);
+
+  /* Layout metrics */
+  --topbar-h: 58px;
+  --bottomnav-h: 64px;
+  --max-w: 1180px;
+}

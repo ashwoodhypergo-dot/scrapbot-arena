@@ -1,0 +1,19 @@
+{
+  "name": "ScrapBot Arena — Offline Bot Builder & Battle",
+  "short_name": "ScrapBot Arena",
+  "description": "Build your own fighting robot on your device, design custom arenas, and battle 32+ pre-coded smart bots 100% offline. Under 1 MB web package with rewarded ad hooks.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#14161A",
+  "theme_color": "#E86A17",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
