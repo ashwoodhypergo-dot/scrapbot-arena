@@ -32,6 +32,7 @@ export function createInitialSave() {
   return {
     coins: 280,
     gems: 8,
+    adminUnlimited: false,
     streak: 0,
     bestStreak: 0,
     wins: 0,

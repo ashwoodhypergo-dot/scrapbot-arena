@@ -25,8 +25,13 @@ import { renderArenaMakerView } from './ui/arenaMakerView.js';
 import { renderLeaguesView } from './ui/leaguesView.js';
 import { renderBattleView } from './ui/battleView.js';
 import { renderSettingsView } from './ui/settingsView.js';
+import { openAdminFlow } from './ui/adminPanel.js';
 
 const save = loadSave();
+if (save.adminUnlimited) {
+  save.coins = Math.max(save.coins, 999999);
+  save.gems = Math.max(save.gems, 999999);
+}
 sfx.setMuted(save.settings.muted);
 
 // Unlock Web Audio on first user gesture
@@ -72,7 +77,13 @@ root.appendChild(shell);
 
 const app = {
   save,
-  persist: () => persistSave(save),
+  persist: () => {
+    if (save.adminUnlimited) {
+      save.coins = Math.max(save.coins, 999999);
+      save.gems = Math.max(save.gems, 999999);
+    }
+    persistSave(save);
+  },
   refreshHeader: () => renderChrome(),
   rerender: () => renderCurrentRoute(),
   navigate: (tab) => {
@@ -113,11 +124,11 @@ function renderChrome() {
     h('div', { className: 'topbar-stats' }, [
       h('div', { className: 'res-chip res-coin', title: 'Coins' }, [
         iconEl('coin', 14),
-        h('span', { textContent: String(save.coins) }),
+        h('span', { textContent: save.adminUnlimited ? '∞' : String(save.coins) }),
       ]),
       h('div', { className: 'res-chip res-gem', title: 'Gems' }, [
         iconEl('gem', 14),
-        h('span', { textContent: String(save.gems) }),
+        h('span', { textContent: save.adminUnlimited ? '∞' : String(save.gems) }),
       ]),
       h(
         'button',
@@ -151,6 +162,17 @@ function renderChrome() {
           if (currentRoute !== 'battle') renderCurrentRoute();
         },
       }),
+      h(
+        'button',
+        {
+          type: 'button',
+          className: `admin-corner-btn ${save.adminUnlimited ? 'active' : ''}`,
+          'aria-label': 'Admin Panel',
+          title: 'Admin',
+          onClick: () => openAdminFlow(app),
+        },
+        iconEl('lock', 13)
+      ),
     ])
   );
 

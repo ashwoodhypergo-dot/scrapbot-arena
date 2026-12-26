@@ -1481,7 +1481,58 @@ canvas {
   }
 }
 
+/* Discreet Admin corner trigger & panel */
+.admin-corner-btn {
+  width: 24px;
+  height: 24px;
+  display: grid;
+  place-items: center;
+  border-radius: 5px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-muted);
+  opacity: 0.42;
+  transition: opacity 0.15s, background 0.15s, color 0.15s, border-color 0.15s;
+  flex-shrink: 0;
+  padding: 0;
+}
+
+.admin-corner-btn:hover,
+.admin-corner-btn:focus-visible {
+  opacity: 1;
+  color: var(--accent-bright);
+  background: var(--bg-surface);
+  border-color: var(--line-subtle);
+}
+
+.admin-corner-btn.active {
+  opacity: 0.9;
+  color: var(--mint);
+}
+
+.admin-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 11px 12px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--line-subtle);
+  border-radius: var(--radius-sm);
+}
+
+.admin-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
 @media (max-width: 420px) {
+  .admin-grid {
+    grid-template-columns: 1fr;
+  }
+
   .brand {
     gap: 7px;
   }
