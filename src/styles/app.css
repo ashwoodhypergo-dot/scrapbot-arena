@@ -1483,15 +1483,15 @@ canvas {
 
 /* Discreet Admin corner trigger & panel */
 .admin-corner-btn {
-  width: 24px;
-  height: 24px;
+  width: 30px;
+  height: 30px;
   display: grid;
   place-items: center;
-  border-radius: 5px;
-  border: 1px solid transparent;
-  background: transparent;
-  color: var(--text-muted);
-  opacity: 0.42;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line-subtle);
+  background: var(--bg-surface);
+  color: #94A3B8;
+  opacity: 0.92;
   transition: opacity 0.15s, background 0.15s, color 0.15s, border-color 0.15s;
   flex-shrink: 0;
   padding: 0;
@@ -1501,13 +1501,14 @@ canvas {
 .admin-corner-btn:focus-visible {
   opacity: 1;
   color: var(--accent-bright);
-  background: var(--bg-surface);
-  border-color: var(--line-subtle);
+  background: var(--bg-elevated);
+  border-color: var(--line-strong);
 }
 
 .admin-corner-btn.active {
-  opacity: 0.9;
+  opacity: 1;
   color: var(--mint);
+  border-color: rgba(34, 197, 94, 0.45);
 }
 
 .admin-row {

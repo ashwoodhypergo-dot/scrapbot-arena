@@ -46,7 +46,10 @@ window.addEventListener('keydown', unlockAudio, { passive: true });
 // Register offline Service Worker in production builds
 if (import.meta.env.PROD && 'serviceWorker' in navigator) {
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('./sw.js').catch(() => {});
+    navigator.serviceWorker
+      .register('./sw.js', { updateViaCache: 'none' })
+      .then((reg) => reg.update().catch(() => {}))
+      .catch(() => {});
   });
 }
 
@@ -171,7 +174,7 @@ function renderChrome() {
           title: 'Admin',
           onClick: () => openAdminFlow(app),
         },
-        iconEl('lock', 13)
+        iconEl('lock', 15)
       ),
     ])
   );
